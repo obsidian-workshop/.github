@@ -1,6 +1,7 @@
 # Obsidian Workshop 🔨
 
 > Community-driven Obsidian plugins — sync, publish, and beyond.
+> 
 > 社区驱动的 Obsidian 插件工坊，专注同步、发布与通用工具开发。
 
 ## 🙋 About / 关于
